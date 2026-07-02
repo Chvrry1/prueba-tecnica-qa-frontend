@@ -1,0 +1,524 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "carrito;agregar-producto-al-carrito",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "Agregar producto al carrito",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 171783800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "que el cliente inició sesión correctamente",
+            "match": {
+              "location": "stepdefinitions\\cart.steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 817887399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "agrega el producto \"Sauce Labs Backpack\"",
+            "match": {
+              "location": "stepdefinitions\\cart.steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 81708899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "el carrito debería contener el producto \"Sauce Labs Backpack\"",
+            "match": {
+              "location": "stepdefinitions\\cart.steps.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3392199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 30959999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api_carrito",
+            "line": 1
+          },
+          {
+            "name": "@agregar_producto",
+            "line": 4
+          },
+          {
+            "name": "@positivo",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "carrito",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Carrito",
+    "tags": [
+      {
+        "name": "@api_carrito",
+        "line": 1
+      }
+    ],
+    "uri": "features\\cart.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkout;compra-exitosa",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "Compra exitosa",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 127931500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "que el cliente tiene el producto \"Sauce Labs Backpack\" en el carrito",
+            "match": {
+              "location": "stepdefinitions\\checkout.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 851865900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "completa la compra con nombre \"Juan\", apellido \"Perez\" y código postal \"12345\"",
+            "match": {
+              "location": "stepdefinitions\\checkout.steps.js:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133331899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "debería visualizar el mensaje \"Thank you for your order!\"",
+            "match": {
+              "location": "stepdefinitions\\checkout.steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2655699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 29902200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api_checkout",
+            "line": 1
+          },
+          {
+            "name": "@compra",
+            "line": 4
+          },
+          {
+            "name": "@positivo",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkout",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Checkout",
+    "tags": [
+      {
+        "name": "@api_checkout",
+        "line": 1
+      }
+    ],
+    "uri": "features\\checkout.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-en-la-pagina-de-saucedemo;login-exitoso",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "Login exitoso",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 147331299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "que el cliente se encuentra en SauceDemo",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1065578599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "inicia sesión con usuario \"standard_user\" y contraseña \"secret_sauce\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 106664199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "debería visualizar la página de productos",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 342400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 22426300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api_login",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 4
+          },
+          {
+            "name": "@positivo",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-en-la-pagina-de-saucedemo;login-con-usuario-bloqueado",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Login con usuario bloqueado",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116863199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "que el cliente se encuentra en SauceDemo",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 608956599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "inicia sesión con usuario \"locked_out_user\" y contraseña \"secret_sauce\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85545399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "debería visualizar el mensaje de error \"Epic sadface: Sorry, this user has been locked out.\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4226000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 22006600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api_login",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 10
+          },
+          {
+            "name": "@negativo",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-en-la-pagina-de-saucedemo;login-con-credenciales-inválidas",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Login con credenciales inválidas",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 114506999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "que el cliente se encuentra en SauceDemo",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 765823800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "inicia sesión con usuario \"usuario_invalido\" y contraseña \"secret_sauce\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 82579799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "debería visualizar el mensaje de error \"Epic sadface: Username and password do not match any user in this service\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3130000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 27000799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api_login",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 16
+          },
+          {
+            "name": "@negativo",
+            "line": 16
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-en-la-pagina-de-saucedemo;login-con-credenciales-inválidas",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Login con credenciales inválidas",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 117673000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "que el cliente se encuentra en SauceDemo",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 867506699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "inicia sesión con usuario \"standard_user\" y contraseña \"clave_falsa\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 76345099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "debería visualizar el mensaje de error \"Epic sadface: Username and password do not match any user in this service\"",
+            "match": {
+              "location": "stepdefinitions\\login.steps.js:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3898299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 22801799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api_login",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 16
+          },
+          {
+            "name": "@negativo",
+            "line": 16
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-en-la-pagina-de-saucedemo",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Login en la pagina de SauceDemo",
+    "tags": [
+      {
+        "name": "@api_login",
+        "line": 1
+      }
+    ],
+    "uri": "features\\login.feature"
+  }
+]

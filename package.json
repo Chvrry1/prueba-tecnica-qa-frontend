@@ -1,0 +1,21 @@
+{
+  "name": "prueba",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --require setup/hooks.js --require stepdefinitions/*.js -f json:cucumber_report.json",
+    "report": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "cucumber-html-reporter": "^7.2.0"
+  }
+}
